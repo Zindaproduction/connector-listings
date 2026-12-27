@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Zindaproduction/gosendit",
+  "title": "GoSendIt",
+  "description": "Send large files by email as secure links with passwords, expiry dates and download tracking.",
+  "version": "1.0.0",
+  "websiteUrl": "https://gosendit.co.uk/claude.php",
+  "icons": [
+    {
+      "src": "https://gosendit.co.uk/assets/images/app-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gosendit.co.uk/mcp"
+    }
+  ]
+}
