@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Zindaproduction/daytabases",
+  "title": "Daytabases",
+  "description": "Find business leads in 200+ countries: live counts, prices, samples and checks of your own list.",
+  "version": "1.0.0",
+  "websiteUrl": "https://daytabases.com/ai.php",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://daytabases.com/mcp"
+    }
+  ]
+}
